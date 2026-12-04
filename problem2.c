@@ -12,14 +12,14 @@ int factchecker(int value,int array[]){
 	if(vvic==0){
 		array[vvic]=value;
 		vvic++;
-		printf("\nthe fact check returned true!!");
+		// printf("\nthe fact check returned true!!");
 		return 1;
 	}
 	while(value!=array[i]){
 		if(array[i]==0){
 			array[i]=value;
 			vvic++;
-			printf("\nthe fact check returned true!for the visited position %d\n",i);
+			// printf("\nthe fact check returned true!for the visited position %d\n",i);
 			return 1;
 		}if(i>max)return 0;i++;
 	}
@@ -41,21 +41,21 @@ int main(){
 		visitedvalue[i]=0;
 	for(int i=0;i<n;i++){
 		if (factchecker(values[i],visitedvalue)){
-		int count = 0;
+		int count = 1;
 		
 
 			
 		for(int j=i+1;j<n;j++){
-			printf("ith:%d\n",values[i]);
-			printf("jth:%d\n",values[j]);
+			// printf("ith:%d\n",values[i]);
+			// printf("jth:%d\n",values[j]);
 			if(values[i]==values[j]&&values[i]!=last&&values[i]){
 				// printf("the count is increased!");
 				count++;
-				printf("the count is increased to:%d for the value%d\n",count,values[i]);
+				// printf("the count is increased to:%d for the value%d\n",count,values[i]);
 			}
 
 		}
-		printf("the jth loop ended!!");
+		// printf("the jth loop ended!!");
 		// if(count>0){
 		// printf("the last value is found!!");
 		if(count<=lastcount){
@@ -86,7 +86,7 @@ printf("the least repeated value:%d and its count:%d\n",last,lastcount);
 printf("the secondleast repeated value:%d and its count:%d\n",secondlast,secondlastcount);
 printf("the thirdleast repeated value:%d and its count:%d\n",thirdlast,thirdlastcount);
 
-printf("the final result:%d",last*secondlast*thirdlast);
+printf("the final result:%d\n",last*secondlast*thirdlast);
 	
 return 0;
 }
